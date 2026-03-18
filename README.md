@@ -13,37 +13,7 @@
 | Backend | FastAPI (Python 3.11) |
 | Frontend | React + Vite + Tailwind |
 
-## Quickstart
 
-```bash
-# 1. Clone / unzip the project
-cd cognidoc
-
-# 2. No .env changes needed — everything is local!
-#    (optional: change OLLAMA_MODEL in .env if you want a different model)
-
-# 3. Launch everything
-docker-compose up --build
-
-# First run will automatically pull llama3:8b (~4.7GB)
-# Grab a coffee — takes 5-10 min depending on your connection
-```
-
-## Services
-| Service | URL |
-|---------|-----|
-| Frontend | http://localhost:5173 |
-| API docs | http://localhost:8000/docs |
-| Health | http://localhost:8000/health |
-| Ollama | http://localhost:11434 |
-| ChromaDB | http://localhost:8001 |
-
-## Changing the model
-Edit `.env`:
-```env
-OLLAMA_MODEL=mistral:7b     # lighter
-OLLAMA_MODEL=llama3:8b      # recommended (default)
-OLLAMA_MODEL=llama3:70b     # best quality (needs 40GB+ RAM)
 ```
 
 ## Project Structure
